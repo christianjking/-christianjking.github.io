@@ -1,11 +1,11 @@
 // ✏️ Edit this file to customize your whole site. No other file needs to change.
 window.SITE = {
-  name: "Your Name",
-  role: "Mechanical & Embedded Systems Engineer",
-  tagline: "I design, build and test hardware that has to work outside the lab.",
+  name: "Christian King",
+  role: "Civil Engineering Student @ University of Toronto",
+  tagline: "Design for the people, build to last.",
   location: "Mississauga, Ontario",
-  email: "you@example.com",
-  resume: "", // e.g. "resume.pdf" (put the file in this folder). Leave "" to hide.
+  email: "christian.king@mail.utoronto.ca",
+  resume: "CHRISTIAN_KING_Resume.pdf", // e.g. "resume.pdf" (put the file in this folder). Leave "" to hide.
   links: [
     { label: "GitHub", url: "https://github.com/your-username" },
     { label: "LinkedIn", url: "https://linkedin.com/in/your-username" }
@@ -20,11 +20,11 @@ window.SITE = {
   },
 
   // Reorder, remove or add sections: about, projects, experience, skills, contact
-  sections: ["about", "projects", "experience", "skills", "contact"],
+  sections: ["about", "experience", "projects", "labs", "skills", "contact"],
 
   about: [
-    "I’m an engineer who likes the whole path from first sketch to field test. Most of my work sits where mechanical design, electronics and firmware meet.",
-    "Replace this text with a short account of what you work on, what you care about, and what you’re looking for next."
+    "Currently enrolled in the Civil Engineering Program + PEY co-op at the University of Toronto with an interest in structural analysis and sustainable materials. I enjoy trying new things, learning new skills, and working alongside others. In my experience, I have given back to the community through fundraisers, coaching, and teaching; helping others is something I strongly value. I aspire to bridge my engineering skills and my desire to serve the community.",
+    "Overall, I am a committed and passionate engineering undergraduate eager to make my mark on the world for the better."
   ],
 
   projects: [
