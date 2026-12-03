@@ -15,14 +15,14 @@ window.SITE = {
   theme: {
     accent: "#002079",      // light mode accent
     accentDark: "#599ae4",  // dark mode accent
-    headingFont: "Bricolage Grotesque",
+    headingFont: "PT Serif",
     bodyFont: "IBM Plex Sans"
   },
 
    // Home page background and motion. Everything switches off for visitors who ask their device to reduce motion.
   effects: {
-    background: "animated", // "video" | "gif" | "animated" (soft drifting color glow) | "none"
-    video: "",              // for "video": e.g. "media/background.mp4" (muted, looping, 10-20 s, under ~10 MB)
+    background: "video", // "video" | "gif" | "animated" (soft drifting color glow) | "none"
+    video: "11300218-hd_1920_1080_24fps",              // for "video": e.g. "media/background.mp4" (muted, looping, 10-20 s, under ~10 MB)
     image: "",              // for "gif": e.g. "media/background.gif"
     poster: "",             // optional still image: shown while a video loads, and to reduce-motion visitors
     mediaOpacity: 0.45,     // 0 = hidden, 1 = full strength. Lower keeps your name readable
