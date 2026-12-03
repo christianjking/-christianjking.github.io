@@ -7,18 +7,28 @@ window.SITE = {
   email: "christian.king@mail.utoronto.ca",
   resume: "CHRISTIAN_KING_Resume.pdf", // e.g. "resume.pdf" (put the file in this folder). Leave "" to hide.
   links: [
-    { label: "GitHub", url: "https://github.com/your-username" },
-    { label: "LinkedIn", url: "https://linkedin.com/in/your-username" }
+    { label: "GitHub", url: "https://christianjking.github.io/-christianjking.github.io/" },
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/christian-king-28j/" }
   ],
 
   // Look and feel. Fonts are any Google Fonts family names.
   theme: {
-    accent: "#c2410c",      // light mode accent
-    accentDark: "#ff8a4c",  // dark mode accent
+    accent: "#002079",      // light mode accent
+    accentDark: "#599ae4",  // dark mode accent
     headingFont: "Bricolage Grotesque",
     bodyFont: "IBM Plex Sans"
   },
 
+  // Motion. All effects switch off automatically for visitors who ask their device to reduce motion.
+  effects: {
+    intro: true,        // sidebar text fades up one line at a time on load
+    reveal: true,       // sections, project cards and jobs fade in as you scroll
+    background: "animated", // "grid" (static) | "animated" (slowly drifting grid) | "video" | "none"
+    video: "",          // for "video": e.g. "media/background.mp4" (muted, looping, 10-20 s, under ~10 MB)
+    poster: "",         // optional still image shown while the video loads, e.g. "media/poster.jpg"
+    videoOpacity: 0.25  // 0 = hidden, 1 = full strength. Keep low so text stays readable
+  },
+  
   // Reorder, remove or add sections: about, projects, experience, skills, contact
   sections: ["about", "experience", "projects", "labs", "skills", "contact"],
 
@@ -29,15 +39,14 @@ window.SITE = {
 
   projects: [
     {
-      title: "Autonomous Irrigation Controller",
-      year: "2025",
-      role: "Lead designer",
-      status: "Shipped",
-      summary: "Solar-powered soil-moisture controller with a custom PCB, enclosure and low-power firmware.",
-      stack: ["KiCad", "C / FreeRTOS", "SolidWorks", "LoRa"],
-      metrics: [{ label: "Battery life", value: "14 months" }, { label: "Unit cost", value: "$38" }],
-      image: "", // optional, e.g. "images/irrigation.jpg"
-      links: [{ label: "Source", url: "https://github.com/your-username/irrigation" }]
+      title: "Aguas Calientes Suspended Footbridge",
+      year: "2025-26",
+      role: "On-site Design Manager",
+      status: "Complete",
+      summary: "65.5m span footbridge built in the rural community of Aguas Calientes, Peruvian-Bolivian border.",
+      stack: ["Work", "PowerPoint", "AutoCAD", "Excel"],
+      metrics: [{ label: "Span", value: "65.5m" }, { label: "Population Serviced", value: "+200" }],
+      image: "_DSC1765.jpg", // optional, e.g. "images/irrigation.jpg"
     },
     {
       title: "Cable-Driven Camera Rig",
