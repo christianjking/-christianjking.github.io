@@ -44,25 +44,23 @@ window.SITE = {
 
   projects: [
     {
-      title: "Autonomous Irrigation Controller",
-      year: "2025",
-      role: "Lead designer",
-      status: "Shipped",
+      title: "Aguas Calientes Suspended Footbridge Construction",
+      year: "2026",
+      role: "Design Lead",
+      status: "Complete",
       summary: "Solar-powered soil-moisture controller with a custom PCB, enclosure and low-power firmware.",
-      stack: ["KiCad", "C / FreeRTOS", "SolidWorks", "LoRa"],
-      metrics: [{ label: "Battery life", value: "14 months" }, { label: "Unit cost", value: "$38" }],
-      image: "", // optional, e.g. "images/irrigation.jpg"
-      links: [{ label: "Source", url: "https://github.com/your-username/irrigation" }]
+      stack: ["AutoCAD", "Excel", "Concrete"],
+      metrics: [{ label: "Span", value: "65.5m" }, { label: "Population Serviced", value: "+200 people" }],
+      image: "eia.jpg", // optional, e.g. "images/irrigation.jpg"
     },
     {
-      title: "Cable-Driven Camera Rig",
-      year: "2024",
-      role: "Mechanical & controls",
-      status: "Prototype",
+      title: "Quebec City Office Building Design",
+      year: "2026",
+      role: "Structural Designer",
+      status: "Complete",
       summary: "Four-axis cable rig with closed-loop tension control for smooth indoor tracking shots.",
-      stack: ["Python", "Fusion 360", "PID control", "Stepper drives"],
+      stack: ["ETABS", "AutoCAD", "Excel"],
       metrics: [{ label: "Positioning error", value: "± 2 mm" }],
-      links: []
     },
     {
       title: "Heat Exchanger Redesign",
