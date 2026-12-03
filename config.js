@@ -19,14 +19,15 @@ window.SITE = {
     bodyFont: "IBM Plex Sans"
   },
 
-  // Motion. All effects switch off automatically for visitors who ask their device to reduce motion.
+   // Home page background and motion. Everything switches off for visitors who ask their device to reduce motion.
   effects: {
-    intro: true,        // sidebar text fades up one line at a time on load
-    reveal: true,       // sections, project cards and jobs fade in as you scroll
-    background: "animated", // "grid" (static) | "animated" (slowly drifting grid) | "video" | "none"
-    video: "",          // for "video": e.g. "media/background.mp4" (muted, looping, 10-20 s, under ~10 MB)
-    poster: "",         // optional still image shown while the video loads, e.g. "media/poster.jpg"
-    videoOpacity: 0.25  // 0 = hidden, 1 = full strength. Keep low so text stays readable
+    background: "animated", // "video" | "gif" | "animated" (soft drifting color glow) | "none"
+    video: "",              // for "video": e.g. "media/background.mp4" (muted, looping, 10-20 s, under ~10 MB)
+    image: "",              // for "gif": e.g. "media/background.gif"
+    poster: "",             // optional still image: shown while a video loads, and to reduce-motion visitors
+    mediaOpacity: 0.45,     // 0 = hidden, 1 = full strength. Lower keeps your name readable
+    intro: true,            // photo, name and one-liner fade up when the page opens
+    reveal: true            // sections, cards and jobs fade in as you scroll
   },
   
   // Reorder, remove or add sections: about, projects, experience, skills, contact
