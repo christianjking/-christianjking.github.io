@@ -80,7 +80,7 @@ window.SITE = {
       org: "Harbourside Engineering Group",
       period: "Incoming May 2027",
       points: [
-        ""
+        "12-month co-op placement."
       ]
     },
     {
@@ -95,10 +95,10 @@ window.SITE = {
   ],
 
   skills: [
-    { group: "Design", items: ["SolidWorks", "Fusion 360", "KiCad", "GD&T"] },
-    { group: "Analysis", items: ["ANSYS", "MATLAB", "FEA / CFD"] },
-    { group: "Software", items: ["Python", "C / C++", "Git", "Linux"] },
-    { group: "Fabrication", items: ["3D printing", "CNC basics", "Soldering / rework"] }
+    { group: "Design", items: ["AutoCAD", "Revit", "Rhino3D"] },
+    { group: "Analysis", items: ["SAP2000", "MATLAB", "ETABS", "ArcGIS"] },
+    { group: "Software", items: ["Word", "Excel", "PowerPoint", "Python"] },
+    { group: "Soft Skills", items: ["Communication", "Teamwork", "Leadership"] }
   ],
 
   footer: "Built with plain HTML. Hosted on GitHub Pages."
