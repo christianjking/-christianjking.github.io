@@ -19,7 +19,7 @@ window.SITE = {
     accentDark: "#263DBD",  // dark mode accent
     glow: "#263DBD",        // second color for the animated background (light mode)
     glowDark: "#263DBD",    // second color for the animated background (dark mode)
-    headingFont: "Ephesis",
+    headingFont: "Beau Rivage",
     bodyFont: "IBM Plex Sans"
   },
 
