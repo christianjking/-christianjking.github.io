@@ -46,7 +46,7 @@ window.SITE = {
       summary: "65.5m span footbridge built in the rural community of Aguas Calientes, Peruvian-Bolivian border.",
       stack: ["Work", "PowerPoint", "AutoCAD", "Excel"],
       metrics: [{ label: "Span", value: "65.5m" }, { label: "Population Serviced", value: "+200" }],
-      image: "_DSC1765.jpg", // optional, e.g. "images/irrigation.jpg"
+      image: "images/_DSC1765.jpg", // optional, e.g. "images/irrigation.jpg"
     },
     {
       title: "Cable-Driven Camera Rig",
