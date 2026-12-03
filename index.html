@@ -6,7 +6,7 @@
 <title>Portfolio</title>
 <meta name="description" content="Engineering portfolio">
 <style>
-:root{--bg:#eef1f4;--card:#f8fafb;--ink:#14202b;--mute:#566574;--rule:#14202b;--soft:rgba(20,32,43,.09);
+:root{--bg:#ffffff;--card:#f5f5f5;--ink:#14202b;--mute:#566574;--rule:#14202b;--soft:rgba(20,32,43,.09);
 --accent:#c2410c;--glow:#2563eb;--heading:"Bricolage Grotesque",system-ui,sans-serif;--body:"IBM Plex Sans",system-ui,sans-serif}
 @media (prefers-color-scheme:dark){:root{--bg:#0f1720;--card:#15212c;--ink:#e6edf3;--mute:#93a1ae;--rule:#5d6d7c;--soft:rgba(230,237,243,.07);--accent:#ff8a4c;--glow:#38bdf8}}
 *{box-sizing:border-box}
@@ -104,7 +104,7 @@ const calm=matchMedia("(prefers-reduced-motion: reduce)").matches, root=document
 // Theme
 const st=document.createElement("style");
 st.textContent=`:root{--accent:${T.accent||"#c2410c"};--glow:${T.glow||"#2563eb"};${T.headingFont?`--heading:"${T.headingFont}",system-ui,sans-serif;`:""}${T.bodyFont?`--body:"${T.bodyFont}",system-ui,sans-serif;`:""}}
-@media (prefers-color-scheme:dark){:root{--accent:${T.accentDark||T.accent||"#ff8a4c"};--glow:${T.glowDark||T.glow||"#38bdf8"}}}`;
+@media (prefers-color-scheme:dark)--bg:#262626;--card:#0d0d0d;
 document.head.append(st);
 const fams=[T.headingFont,T.bodyFont].filter(Boolean).map(f=>"family="+encodeURIComponent(f).replace(/%20/g,"+")+":wght@400;600;700");
 if(fams.length)document.head.append(h("link",{rel:"preconnect",href:"https://fonts.googleapis.com"}),
