@@ -104,8 +104,7 @@ const calm=matchMedia("(prefers-reduced-motion: reduce)").matches, root=document
 // Theme
 const st=document.createElement("style");
 st.textContent=`:root{--accent:${T.accent||"#c2410c"};--glow:${T.glow||"#2563eb"};${T.headingFont?`--heading:"${T.headingFont}",system-ui,sans-serif;`:""}${T.bodyFont?`--body:"${T.bodyFont}",system-ui,sans-serif;`:""}}
-@media (prefers-color-scheme:dark){:root{--bg:#000000;--card:#0d0d0d;--ink:#e6edf3;--mute:#9aa4ad;--rule:#5c5c5c;--soft:rgba(230,237,243,.07);--accent:#ff8a4c;--glow:#38bdf8}};
-document.head.append(st);
+@media (prefers-color-scheme:dark){:root{--accent:${T.accentDark||T.accent||"#ff8a4c"};--glow:${T.glowDark||T.glow||"#38bdf8"}}}`;
 const fams=[T.headingFont,T.bodyFont].filter(Boolean).map(f=>"family="+encodeURIComponent(f).replace(/%20/g,"+")+":wght@400;600;700");
 if(fams.length)document.head.append(h("link",{rel:"preconnect",href:"https://fonts.googleapis.com"}),
   h("link",{rel:"stylesheet",href:"https://fonts.googleapis.com/css2?"+fams.join("&")+"&display=swap"}));
