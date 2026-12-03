@@ -78,19 +78,21 @@ window.SITE = {
 
   experience: [
     {
-      role: "Junior Design Engineer",
-      org: "Company Name",
-      period: "2024 – Present",
+      role: "Structural Engineering Student",
+      org: "Harbourside Engineering Group",
+      period: "Incoming May 2027",
       points: [
-        "Led the redesign of a sheet-metal assembly, reducing part count by 30 %.",
-        "Wrote test fixtures and automated reports that shortened validation by two days."
+        ""
       ]
     },
     {
-      role: "Engineering Co-op",
-      org: "Another Company",
-      period: "2022 – 2023",
-      points: ["Supported prototyping and DFM reviews for a consumer hardware line."]
+      role: "STEM Instructor",
+      org: "University of Toronto",
+      period: "May 2025 – Aug 2025",
+      points: ["Designed and delivered robotics-focused STEM programs for Grades 3–4 and 7–8, including writing course proposals and lesson plans via Word, activity prototyping, and classroom instruction working in a team of 2–3 people.", 
+               "Successfully handled conflicts amongst students and made accommodations for students with learning exceptionalities.",
+               "Overall, programmed and delivered 3 different courses over 2 months, instructing over 120 different students."
+              ]
     }
   ],
 
