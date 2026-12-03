@@ -1,32 +1,32 @@
 // ✏️ Edit this file to customize your whole site. No other file needs to change.
 window.SITE = {
-  name: "Your Name",
+  name: "Christian King",
   // Home page shows only your name, photo and this one-liner (tagline).
-  role: "Mechanical & Embedded Systems Engineer",
-  tagline: "I design, build and test hardware that has to work outside the lab.",
+  role: "Civil Engineering Student",
+  tagline: "Design for the people, Build to last.",
   location: "Mississauga, Ontario",
-  photo: "", // profile photo shown on the home page, e.g. "images/profile.jpg" (square works best)
-  email: "you@example.com",
-  resume: "", // e.g. "resume.pdf" (put the file in this folder). Leave "" to hide.
+  photo: "LinkedIn_Photo.png", // profile photo shown on the home page, e.g. "images/profile.jpg" (square works best)
+  email: "christian.king@mail.utoronto.ca",
+  resume: "CHRISTIAN_KING_Resume", // e.g. "resume.pdf" (put the file in this folder). Leave "" to hide.
   links: [
-    { label: "GitHub", url: "https://github.com/your-username" },
-    { label: "LinkedIn", url: "https://linkedin.com/in/your-username" }
+    { label: "GitHub", url: "https://christianjking.github.io/-christianjking.github.io/" },
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/christian-king-28j/" }
   ],
 
   // Look and feel. Fonts are any Google Fonts family names.
   theme: {
-    accent: "#c2410c",      // light mode accent
-    accentDark: "#ff8a4c",  // dark mode accent
-    glow: "#2563eb",        // second color for the animated background (light mode)
-    glowDark: "#38bdf8",    // second color for the animated background (dark mode)
-    headingFont: "Bricolage Grotesque",
+    accent: "#00195E",      // light mode accent
+    accentDark: "#263DBD",  // dark mode accent
+    glow: "#263DBD",        // second color for the animated background (light mode)
+    glowDark: "#263DBD",    // second color for the animated background (dark mode)
+    headingFont: "Ephesis",
     bodyFont: "IBM Plex Sans"
   },
 
   // Home page background and motion. Everything switches off for visitors who ask their device to reduce motion.
   effects: {
-    background: "animated", // "video" | "gif" | "animated" (soft drifting color glow) | "none"
-    video: "",              // for "video": e.g. "media/background.mp4" (muted, looping, 10-20 s, under ~10 MB)
+    background: "video", // "video" | "gif" | "animated" (soft drifting color glow) | "none"
+    video: "toronto_bg.mp4",              // for "video": e.g. "media/background.mp4" (muted, looping, 10-20 s, under ~10 MB)
     image: "",              // for "gif": e.g. "media/background.gif"
     poster: "",             // optional still image: shown while a video loads, and to reduce-motion visitors
     mediaOpacity: 0.45,     // 0 = hidden, 1 = full strength. Lower keeps your name readable
@@ -35,11 +35,11 @@ window.SITE = {
   },
 
   // Reorder, remove or add sections: about, projects, experience, skills, contact
-  sections: ["about", "projects", "experience", "skills", "contact"],
+  sections: ["about", "experience", "projects", "skills", "labs", "contact"],
 
   about: [
-    "I’m an engineer who likes the whole path from first sketch to field test. Most of my work sits where mechanical design, electronics and firmware meet.",
-    "Replace this text with a short account of what you work on, what you care about, and what you’re looking for next."
+    "Currently enrolled in the Civil Engineering Program + PEY co-op at the University of Toronto with an interest in structural analysis and sustainable materials. I enjoy trying new things, learning new skills, and working alongside others. In my experience, I have given back to the community through fundraisers, coaching, and teaching; helping others is something I strongly value. I aspire to bridge my engineering skills and my desire to serve the community.",
+    "Overall, I am a committed and passionate engineering undergraduate eager to make my mark on the world for the better."
   ],
 
   projects: [
