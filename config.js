@@ -16,7 +16,7 @@ window.SITE = {
   // Look and feel. Fonts are any Google Fonts family names.
   theme: {
     accent: "#00195E",      // light mode accent
-    accentDark: "#263DBD",  // dark mode accent
+    accentDark: "#1229B3",  // dark mode accent
     glow: "#263DBD",        // second color for the animated background (light mode)
     glowDark: "#263DBD",    // second color for the animated background (dark mode)
     headingFont: "Beau Rivage",
