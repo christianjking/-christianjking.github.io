@@ -2,128 +2,27 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Engineering portfolio">
-<style>
-:root{--bg:#ffffff;--card:#f5f5f5;--ink:#14202b;--mute:#566574;--rule:#14202b;--soft:rgba(20,32,43,.09);
---accent:#c2410c;--glow:#2563eb;--heading:"Bricolage Grotesque",system-ui,sans-serif;--body:"IBM Plex Sans",system-ui,sans-serif}
-@media (prefers-color-scheme:dark){:root{--bg:#0f1720;--card:#15212c;--ink:#e6edf3;--mute:#93a1ae;--rule:#5d6d7c;--soft:rgba(230,237,243,.07);--accent:#ff8a4c;--glow:#38bdf8}}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body)}
-a{color:var(--accent);text-underline-offset:.2em}
-a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-
-/* Background layer (fixed, fades out as you scroll) */
-.bgfx{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
-.bgfx video,.bgfx img{display:block;width:100%;height:100%;object-fit:cover}
-.bgfx.m::after{content:"";position:absolute;inset:0;background:var(--bg);opacity:var(--vo,.55)}
-.bgfx.g{background:var(--bg)}
-.bgfx.g::before,.bgfx.g::after{content:"";position:absolute;width:80vmax;height:80vmax;border-radius:50%;opacity:.34;animation:float 26s ease-in-out infinite alternate}
-.bgfx.g::before{background:radial-gradient(circle,var(--accent) 0,transparent 62%);top:-30vmax;left:-20vmax}
-.bgfx.g::after{background:radial-gradient(circle,var(--glow) 0,transparent 62%);right:-25vmax;bottom:-35vmax;animation-duration:34s;animation-direction:alternate-reverse}
-.bgfx.g.still::before,.bgfx.g.still::after{animation:none}
-@keyframes float{to{transform:translate(14vmax,10vmax) scale(1.18)}}
-
-/* Home */
-.hero{min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:2rem}
-.hero-in{display:flex;flex-direction:column;align-items:center;text-align:center;gap:1.4rem;will-change:opacity,transform}
-.photo{width:clamp(130px,22vw,190px);aspect-ratio:1;border-radius:50%;border:3px solid var(--ink);
-box-shadow:0 0 0 8px var(--bg),0 0 0 10px var(--rule);overflow:hidden;display:grid;place-items:center;background:var(--card);margin-bottom:.4rem}
-.photo img{width:100%;height:100%;object-fit:cover;display:block}
-.photo span{font:700 3rem var(--heading);color:var(--accent)}
-h1{font:700 clamp(2.6rem,8vw,5.5rem)/1 var(--heading);margin:0;letter-spacing:-.025em}
-.tag{font:400 clamp(1.05rem,2.4vw,1.4rem)/1.4 var(--body);color:var(--mute);margin:0;max-width:32ch}
-@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-.fx-intro .hero-in>*{opacity:0;animation:up .8s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(var(--i,0)*140ms + 150ms)}
-
-/* Menu */
-.menu-btn{position:fixed;top:1rem;right:1rem;z-index:50;display:flex;align-items:center;gap:.6rem;font:600 .95rem var(--body);
-color:var(--ink);background:var(--card);border:2px solid var(--rule);padding:.5rem .9rem;cursor:pointer}
-.menu-btn i{display:block;width:18px;height:12px;background:linear-gradient(var(--ink) 0 2px,transparent 2px 5px,var(--ink) 5px 7px,transparent 7px 10px,var(--ink) 10px 12px)}
-.menu-panel{position:fixed;top:4rem;right:1rem;z-index:50;min-width:200px;background:var(--card);border:2px solid var(--rule);padding:.4rem;
-visibility:hidden;opacity:0;transform:translateY(-8px);transition:opacity .2s,transform .2s,visibility 0s .2s}
-.menu-panel.open{visibility:visible;opacity:1;transform:none;transition:opacity .2s,transform .2s}
-.menu-panel ul{list-style:none;margin:0;padding:0}
-.menu-panel a{display:block;color:var(--ink);text-decoration:none;padding:.55rem .8rem;border-left:3px solid transparent}
-.menu-panel a:hover,.menu-panel a:focus-visible{border-color:var(--accent);background:var(--soft)}
-
-/* Sections */
-main{max-width:62rem;margin:0 auto;padding:5rem clamp(1.25rem,5vw,3rem) 4rem}
-section{margin-bottom:4.5rem;scroll-margin-top:1.5rem}
-h2{font:700 1.7rem/1.1 var(--heading);margin:0 0 1.5rem;padding-top:.8rem;border-top:2px solid var(--rule)}
-.about p{max-width:62ch;margin:0 0 1rem}
-.about .kicker{color:var(--accent);font-weight:600}
-.proj{background:var(--card);border:2px solid var(--rule);margin-bottom:1.75rem}
-.proj>.body{padding:1.25rem 1.4rem}
-.proj h3{font:700 1.35rem/1.2 var(--heading);margin:0 0 .4rem}
-.proj p{margin:0;max-width:62ch}
-.proj img{display:block;width:100%;max-height:320px;object-fit:cover;border-bottom:2px solid var(--rule)}
-.tb{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));margin:0;border-top:2px solid var(--rule)}
-.tb div{padding:.55rem .9rem;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);margin:0 -1px -1px 0}
-.tb dt{font-size:.8rem;color:var(--mute)}
-.tb dd{margin:0;font-weight:600;font-size:.97rem}
-.tb .wide{grid-column:1/-1}
-.status{display:inline-block;font-size:.85rem;font-weight:600;color:var(--accent);border:1.5px solid var(--accent);padding:0 .5rem;margin-bottom:.6rem}
-.plinks{display:flex;gap:1.1rem;padding:.7rem 1.4rem;border-top:1px solid var(--rule);margin:0;list-style:none}
-.job{display:grid;grid-template-columns:9.5rem 1fr;gap:1rem;margin-bottom:1.6rem}
-.job time{color:var(--mute);font-size:.95rem}
-.job h3{font:700 1.1rem/1.3 var(--heading);margin:0}
-.job ul{margin:.4rem 0 0;padding-left:1.1rem}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.4rem}
-.skills h3{font:700 1rem var(--heading);margin:0 0 .4rem}
-.skills ul{margin:0;padding:0;list-style:none;color:var(--mute)}
-.contact a.big{font:700 clamp(1.4rem,3vw,2rem) var(--heading)}
-.contact .links{list-style:none;margin:0;padding:0;display:flex;gap:1.2rem;flex-wrap:wrap}
-.contact .loc{color:var(--mute)}
-footer{color:var(--mute);font-size:.9rem}
-.fx-reveal .rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1)}
-.fx-reveal .rv.in{opacity:1;transform:none}
-@media (max-width:640px){.job{grid-template-columns:1fr;gap:.2rem}}
-</style>
+<title>Portfolio</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<button class="menu-btn" id="mb" aria-expanded="false" aria-controls="mp"><i aria-hidden="true"></i>Menu</button>
-<nav class="menu-panel" id="mp" aria-label="Sections"></nav>
 <header class="hero" id="home"><div class="hero-in" id="hero"></div></header>
 <main id="main"></main>
 <noscript><p style="padding:2rem">This site needs JavaScript to show its content.</p></noscript>
 <script src="config.js"></script>
+<script src="site.js"></script>
 <script>
 (function(){
-const S=window.SITE||{}, T=S.theme||{}, E=S.effects||{};
-const h=(tag,attrs,...kids)=>{const e=document.createElement(tag);
-  for(const[k,v]of Object.entries(attrs||{})){if(v==null||v==="")continue;k==="class"?e.className=v:e.setAttribute(k,v)}
-  kids.flat().forEach(c=>{if(c!=null&&c!==false)e.append(c)});return e};
-const link=l=>h("a",{href:l.url,...(/^https?:/.test(l.url)?{target:"_blank",rel:"noopener"}:{})},l.label);
-const list=(items,cls)=>h("ul",{class:cls},(items||[]).map(i=>h("li",{},typeof i==="string"?i:link(i))));
-const calm=matchMedia("(prefers-reduced-motion: reduce)").matches, root=document.documentElement;
-
-// Theme
-const st=document.createElement("style");
-st.textContent=`:root{--accent:${T.accent||"#c2410c"};--glow:${T.glow||"#2563eb"};${T.headingFont?`--heading:"${T.headingFont}",system-ui,sans-serif;`:""}${T.bodyFont?`--body:"${T.bodyFont}",system-ui,sans-serif;`:""}}
-@media (prefers-color-scheme:dark){:root{--accent:${T.accentDark||T.accent||"#ff8a4c"};--glow:${T.glowDark||T.glow||"#38bdf8"}}}`;
-const fams=[T.headingFont,T.bodyFont].filter(Boolean).map(f=>"family="+encodeURIComponent(f).replace(/%20/g,"+")+":wght@400;600;700");
-if(fams.length)document.head.append(h("link",{rel:"preconnect",href:"https://fonts.googleapis.com"}),
-  h("link",{rel:"stylesheet",href:"https://fonts.googleapis.com/css2?"+fams.join("&")+"&display=swap"}));
-document.title=`${S.name||"Portfolio"} – ${S.role||"Engineer"}`;
+const {S,E,h,link,list,calm,root,slug,menu,reveal,titles}=window.UI;
 document.querySelector("meta[name=description]").content=S.tagline||"";
-
-// Sections
-const titles={about:"About",projects:"Projects",experience:"Experience",skills:"Skills",contact:"Contact"};
 const R={
 about:()=>h("div",{class:"about"},[S.role||S.location?h("p",{class:"kicker"},[S.role,S.location].filter(Boolean).join(" · ")):null,...(S.about||[]).map(p=>h("p",{},p))]),
-projects:()=>(S.projects||[]).map(p=>h("article",{class:"proj"},
-  p.image?h("img",{src:p.image,alt:p.title,loading:"lazy"}):null,
-  h("div",{class:"body"},p.status?h("span",{class:"status"},p.status):null,h("h3",{},p.title),h("p",{},p.summary)),
-  h("dl",{class:"tb"},
-    p.year?h("div",{},h("dt",{},"Year"),h("dd",{},p.year)):null,
-    p.role?h("div",{},h("dt",{},"Role"),h("dd",{},p.role)):null,
-    (p.metrics||[]).map(m=>h("div",{},h("dt",{},m.label),h("dd",{},m.value))),
-    (p.stack||[]).length?h("div",{class:"wide"},h("dt",{},"Tools"),h("dd",{},p.stack.join(", "))):null),
-  (p.links||[]).length?list(p.links,"plinks"):null)),
+projects:()=>h("div",{},h("p",{class:"lead"},S.projectsTeaser||"Selected work, with full write-ups and images."),
+  h("div",{class:"plist"},(S.projects||[]).map((p,i)=>h("a",{href:"projects.html#"+slug(p,i)},
+    h("span",{},h("strong",{},p.title),p.role?h("small",{},p.role):null),h("span",{class:"pm"},[p.year,p.status].filter(Boolean).join(" · "))))),
+  h("a",{class:"btn",href:"projects.html"},"View all projects →")),
 experience:()=>(S.experience||[]).map(j=>h("div",{class:"job"},h("time",{},j.period),
   h("div",{},h("h3",{},`${j.role}, ${j.org}`),h("ul",{},(j.points||[]).map(x=>h("li",{},x)))))),
 skills:()=>h("div",{class:"skills"},(S.skills||[]).map(g=>h("div",{},h("h3",{},g.group),list(g.items)))),
@@ -138,19 +37,12 @@ const hero=document.getElementById("hero"), main=document.getElementById("main")
 
 // Home: photo, name, one-liner
 const initials=(S.name||"?").split(/\s+/).map(w=>w[0]).slice(0,2).join("").toUpperCase();
-hero.append(h("div",{class:"photo"},S.photo?h("img",{src:S.photo,alt:(S.name||"")+" profile photo"}):h("span",{"aria-hidden":"true"},initials)),
-  h("h1",{},S.name||""),h("p",{class:"tag"},S.tagline));
+const img=S.photo?h("img",{src:S.photo,alt:(S.name||"")+" profile photo"}):null;
+if(img&&S.photoPosition)img.style.objectPosition=S.photoPosition;
+hero.append(h("div",{class:"photo"},img||h("span",{"aria-hidden":"true"},initials)),h("h1",{},S.name||""),h("p",{class:"tag"},S.tagline));
 order.forEach(k=>main.append(h("section",{id:k},h("h2",{},titles[k]),R[k]())));
 main.append(h("footer",{},S.footer));
-
-// Pop-out menu
-const btn=document.getElementById("mb"), panel=document.getElementById("mp");
-panel.append(h("ul",{},[["home","Home"],...order.map(k=>[k,titles[k]])].map(([k,t])=>h("li",{},h("a",{href:"#"+k},t)))));
-const setMenu=o=>{panel.classList.toggle("open",o);btn.setAttribute("aria-expanded",String(o))};
-btn.addEventListener("click",e=>{e.stopPropagation();setMenu(!panel.classList.contains("open"))});
-panel.addEventListener("click",e=>{if(e.target.closest("a"))setMenu(false)});
-document.addEventListener("click",e=>{if(!panel.contains(e.target))setMenu(false)});
-document.addEventListener("keydown",e=>{if(e.key==="Escape"&&panel.classList.contains("open")){setMenu(false);btn.focus()}});
+menu(order,true);
 
 // Background: "video" | "gif" | "animated" | "none"
 const type=E.background||"animated", op=E.mediaOpacity??E.videoOpacity??.45;
@@ -168,14 +60,9 @@ if(type!=="none"){
     }else layer.append(h("img",{src,alt:""}));
   }
 }
-
-// Motion: intro, scroll reveal, and home fading into the sections
 if(E.intro!==false&&!calm){root.classList.add("fx-intro");[...hero.children].forEach((c,i)=>c.style.setProperty("--i",i))}
-if(E.reveal!==false&&!calm&&"IntersectionObserver"in window){
-  root.classList.add("fx-reveal");
-  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
-  main.querySelectorAll("section>h2,.proj,.job,.skills>div,.about p,.contact>*").forEach(el=>{el.classList.add("rv");io.observe(el)});
-}
+reveal("section>h2,.job,.skills>div,.about p,.contact>*,.plist a,.btn,.lead");
+// Home fades into the sections as you scroll
 let tick=false;
 const fade=()=>{tick=false;const p=Math.min(1,Math.max(0,scrollY/(innerHeight*.75)));
   hero.style.opacity=1-p;if(!calm)hero.style.transform=`translateY(${-p*30}px)`;if(layer)layer.style.opacity=1-p};

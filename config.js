@@ -6,6 +6,7 @@ window.SITE = {
   tagline: "Design for the people, Build to last.",
   location: "Mississauga, Ontario",
   photo: "LinkedIn_Photo.png", // profile photo shown on the home page, e.g. "images/profile.jpg" (square works best)
+  photoPosition: "50% 25%", // which part of the photo shows in the circle: "horizontal vertical" (lower 2nd number shows more of the top)
   email: "christian.king@mail.utoronto.ca",
   resume: "CHRISTIAN_KING_Resume", // e.g. "resume.pdf" (put the file in this folder). Leave "" to hide.
   links: [
@@ -15,10 +16,8 @@ window.SITE = {
 
   // Look and feel. Fonts are any Google Fonts family names.
   theme: {
-    accent: "#00195E",      // light mode accent
-    accentDark: "#1229B3",  // dark mode accent
-    glow: "#263DBD",        // second color for the animated background (light mode)
-    glowDark: "#263DBD",    // second color for the animated background (dark mode)
+    accent: "#00195E",      // main accent color (links, buttons, highlights)
+    glow: "#263DBD",        // second color for the "animated" background
     headingFont: "Beau Rivage",
     bodyFont: "IBM Plex Sans"
   },
@@ -35,13 +34,17 @@ window.SITE = {
   },
 
   // Reorder, remove or add sections: about, projects, experience, skills, contact
-  sections: ["about", "experience", "projects", "skills", "labs", "contact"],
+  sections: ["about", "experience", "projects", "skills", "contact"],
 
   about: [
     "Currently enrolled in the Civil Engineering Program + PEY co-op at the University of Toronto with an interest in structural analysis and sustainable materials. I enjoy trying new things, learning new skills, and working alongside others. In my experience, I have given back to the community through fundraisers, coaching, and teaching; helping others is something I strongly value. I aspire to bridge my engineering skills and my desire to serve the community.",
     "Overall, I am a committed and passionate engineering undergraduate eager to make my mark on the world for the better."
   ],
 
+  projectsTeaser: "A selection of my work. Open any project for the full write-up.", // short line on the home page
+  projectsIntro: "Detailed write-ups of my design and construction projects.", // intro on the Projects page
+
+  // Each project appears on projects.html. Optional per project: slug, details (list of paragraphs), gallery (list of images), links.
   projects: [
     {
       title: "Aguas Calientes Suspended Footbridge Construction",
@@ -51,7 +54,15 @@ window.SITE = {
       summary: "Solar-powered soil-moisture controller with a custom PCB, enclosure and low-power firmware.",
       stack: ["AutoCAD", "Excel", "Concrete"],
       metrics: [{ label: "Span", value: "65.5m" }, { label: "Population Serviced", value: "+200 people" }],
-      image: "eia.jpg", // optional, e.g. "images/irrigation.jpg"
+      image: "eia.jpg", // large cover image at the top of the project, e.g. "images/irrigation.jpg"
+      details: [
+        "Write as many paragraphs as you like here: the problem, your role, your design approach and the result.",
+        "Each line in this list becomes its own paragraph."
+      ],
+      gallery: [ // optional extra images with captions
+        // { src: "images/footbridge-2.jpg", caption: "Deck during construction" }
+      ],
+      links: [],
     },
     {
       title: "Quebec City Office Building Design",
