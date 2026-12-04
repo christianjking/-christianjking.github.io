@@ -1,14 +1,14 @@
 // ✏️ Edit this file to customize your whole site. No other file needs to change.
 window.SITE = {
-  name: "Christian King",
+  name: "CHRISTIAN KING",
   // Home page shows only your name, photo and this one-liner (tagline).
   role: "Civil Engineering Student",
-  tagline: "Design for the people, Build to last.",
+  tagline: "Design for the people. Build to last.",
   location: "Mississauga, Ontario",
-  photo: "LinkedIn_Photo.png", // profile photo shown on the home page, e.g. "images/profile.jpg" (square works best)
+  photo: "_DSC2336.JPG", // profile photo shown on the home page, e.g. "images/profile.jpg" (square works best)
   photoPosition: "50% 25%", // which part of the photo shows in the circle: "horizontal vertical" (lower 2nd number shows more of the top)
   email: "christian.king@mail.utoronto.ca",
-  resume: "CHRISTIAN_KING_Resume", // e.g. "resume.pdf" (put the file in this folder). Leave "" to hide.
+  resume: "CHRISTIAN_KING_Resume.pdf", // e.g. "resume.pdf" (put the file in this folder). Leave "" to hide.
   links: [
     { label: "GitHub", url: "https://christianjking.github.io/-christianjking.github.io/" },
     { label: "LinkedIn", url: "https://www.linkedin.com/in/christian-king-28j/" }
@@ -18,8 +18,8 @@ window.SITE = {
   theme: {
     accent: "#00195E",      // main accent color (links, buttons, highlights)
     glow: "#263DBD",        // second color for the "animated" background
-    headingFont: "Beau Rivage",
-    bodyFont: "IBM Plex Sans"
+    headingFont: "PT Serif",
+    bodyFont: "PT Sans"
   },
 
   // Home page background and motion. Everything switches off for visitors who ask their device to reduce motion.
@@ -74,12 +74,12 @@ window.SITE = {
       metrics: [{ label: "Positioning error", value: "± 2 mm" }],
     },
     {
-      title: "Heat Exchanger Redesign",
-      year: "2023",
-      role: "Analyst",
-      status: "In service",
+      title: "Small Tower Construction",
+      year: "2026",
+      role: "Model Maker",
+      status: "Complete",
       summary: "CFD-guided redesign of a plate heat exchanger that cut pressure drop without losing capacity.",
-      stack: ["ANSYS Fluent", "MATLAB", "GD&T"],
+      stack: ["Revit", "AutoCAD", "Excel"],
       metrics: [{ label: "Pressure drop", value: "−18 %" }],
       links: []
     }
@@ -109,7 +109,7 @@ window.SITE = {
     { group: "Design", items: ["AutoCAD", "Revit", "Rhino3D"] },
     { group: "Analysis", items: ["SAP2000", "MATLAB", "ETABS", "ArcGIS"] },
     { group: "Software", items: ["Word", "Excel", "PowerPoint", "Python"] },
-    { group: "Soft Skills", items: ["Communication", "Teamwork", "Leadership"] }
+    { group: "Workplace", items: ["Communication", "Teamwork", "Leadership"] }
   ],
 
   footer: "Built with plain HTML. Hosted on GitHub Pages."
